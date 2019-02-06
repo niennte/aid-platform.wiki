@@ -4,7 +4,7 @@ One-to-many match making platform, offering to members an ability to either publ
 
 ### What does it do? 
 
-The app has effective mechanisms to enable communication (messages with push updates, presence indicators, and IM for members who are online), and is highly responsive to real time data changes (it relies on push notifications to trigger requests for updates, all the way through to the API and back). Also, it has fast and scalable geospacial capabilities (distance calculation, location based queries).
+The app gives a user the ability to register with an id and password, and then publish a "request", or respond to one published by another member. Published "requests" are geolocated as part of request creation, and are displayed on a map. Published request has a way to IM the poster if they are online, drop a private message, officially "respond" to a request, i.e. commit to fulfill it, and mark own request, or own response as "done". 
 
 
 ### Stack
@@ -24,6 +24,10 @@ Therefore I chose to build a prototype instead, meeting the requirements, but in
 
 ### On the bright side:
 
+1) the app is effective
+The app has effective mechanisms to enable communication (messages with push updates, presence indicators, and IM for members who are online), and is highly responsive to real time data changes (it relies on push notifications to trigger requests for updates, all the way through to the API and back). Also, it has fast and scalable geospacial capabilities (distance calculation, location based queries).
+
+2) the app is useful
 Here's what I see as possible value-offering scenarios for this prototype, with only minor modifications / enhancements:
 
 - car-pooling / ride sharing portal, with "requests" being meeting points, drop off points, or desired locations of the rides, and "responders" being ride seekers - and vice versa (two different map dashboards would do it). The party offering car-pool ride would be asked to enable a GPS tracking device for the duration of the ride, for everybody's protection, which could be rendered on the dashboard and available to all participating parties, similar to Uber. Both driver and passengers are government-verified, so everybody is safe while nobody's privacy is exposed (only meet up locations are visible on map). A necessary extra feature would be a matchabe time table, for the rides. There are further enhancements feasible with the stack used in the prototype: real time vehicle tracking, suggested itineraries / driving directions (eg, using Google), calculating distances (implemented, but as a crow flies -- not as a car drives), a list of locations suitable for pick up / for off (plazas, parking lots, etc.), could be user contributed. Traffic updates could be pulled in too via some third-party API. Existing functionality (messaging, IM, real time map rendering) would offer a definite value. 
