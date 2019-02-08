@@ -57,11 +57,11 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 	 - matching organic farmers with people interested in certain types of organic foods, based on locations of farmer's markets. "Requests" are aggregated around a farmer's market locations based on proximity, and displayed to farmers in a weighted manner (e.g., if I am a farmer and have carrots for sale, I can see markers with number of likely number of carrot buyers in the proximity of each farmer's market so I could chose where to go).  
 	 - matching information seekers/learners with persons willing to organize and conduct a public workshop or event on a sought-after subject (technical knowledge, legal knowledge, photography, organizing independent travel, singing in a quire etc.) It is different from a meetup in that people would be able to express their interest in a subject, and get matched based on geographical proximity, with "volunteers" being generous persons with some valuable to share. The locations would be a public venue, matched programmatically to a number of persons with the same interest in the same area against a list of suitable public venues. The result would be displayed on a map, with the number of "requestors" in the area. 
 
-### Why would I want to build anything as ~~crazy~~ abstract as that?
+### Why would I want to build anything as ~~crazy as that~~ an abstract prototype?
 
 I didn't.
 
-It came my way as an academic curriculum project, with specifications apparently designed ~~by some one who has never been to planet Earth yet~~ with no practical application in mind. 
+It came into my life as an academic curriculum project, with specifications apparently designed ~~by some one who has never been to planet Earth yet~~ with no practical application in mind. 
 
 The problem I was solving was that, based on my years of experience as a lady programmer, I came to the conclusion I needed a piece of paper with word "degree" on it, in English. I've got papers that are in English, and I've got other papers that one would think reasonably amount to a degree, and some more papers that got lost and cannot be restored short of dedicating the rest of my life to the mission. 
 
