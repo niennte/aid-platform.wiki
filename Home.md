@@ -56,6 +56,8 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 
 I didn't.
 
-It came my way as an academic curriculum project, with specifications apparently designed ~~by some one who has never been to planet Earth~~ with no practical application in mind. 
+It came my way as an academic curriculum project, with specifications apparently designed ~~by some one who has never been to planet Earth yet~~ with no practical application in mind. 
 
-The problem I was solving was that, based on my years of experience as a lady programmer, I came to the conclusion I needed a piece of paper with word "degree" on it, in English. I've got papers that are in English, and I've got papers that could be a degree in a better world. Now I've got one that has it all. I've also build something nice. 
+The problem I was solving was that, based on my years of experience as a lady programmer, I came to the conclusion I needed a piece of paper with word "degree" on it, in English. I've got papers that are in English, and I've got other papers that one would think reasonably amount to a degree, and some more papers that got lost and cannot be restored short of dedicating the rest of my life to the mission. 
+
+Now, thanks to this project, I've got one that has it all, and is not lost yet. I've also built something nice. 
