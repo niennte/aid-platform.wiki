@@ -26,7 +26,7 @@ The behavioral specifications for this project are hefty! Take your time to read
 ###### Accounts
 A user must be able to sign up. They can create an account with their first name, last name, email address, and an upload button to submit a copy of a government-approved ID (approved formats: .jpg, .png, .pdf).
 
-- _Unfortunately, the fact that some one has an ID doesn't guarantee that they would do what they say. Most if not all wrong-doing is perpetrated by people who do have government-issued IDs. What prevents a lot of wrong-doing is accountability (knowing who people are). It seems mathematically impossible to address that, without modifying the suggested model. Again, here are some [viable ways to do just that](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
+- _Unfortunately, the fact that some one has an ID doesn't guarantee that they would do what they say. Most if not all wrong-doing is perpetrated by people who do have government-issued IDs. What prevents a lot of wrong-doing is accountability (knowing who people are). It seems mathematically impossible to address that, without modifying the suggested model. Again, here are some [viable ways to give back to the community](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
 
 You do not need to worry about validating that an ID is government-issued or not. You only need to make sure that there is an upload functionality when creating an account and that it accepts the correct file formats.
 
