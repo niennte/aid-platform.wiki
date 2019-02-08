@@ -63,6 +63,6 @@ I didn't.
 
 It came into my life as an academic curriculum project, with [specifications](https://github.com/niennte/aid-platform/wiki/Specifications) apparently designed by some very nice person ~~who has never been to planet Earth yet~~ with no practical application in mind. 
 
-The problem I was solving was that, based on my years of experience as a lady programmer, I came to the conclusion I needed a piece of paper with word "degree" on it, in English. I've got papers that are in English, and I've got other papers that one would think reasonably amount to a degree, and some more papers that got lost and cannot be restored short of dedicating the rest of my life to the mission. 
+The problem I was solving was that, based on my years of experience as a lady programmer, I came to the conclusion I needed a piece of paper with words "degree in development" on it, in English. I've got documents that are in English, and I've got other documents that one would think reasonably amount to a degree in development, and some more documents that got lost and cannot be restored short of dedicating the rest of my life to the mission. 
 
-Now, thanks to this project, I've got a document that has it all, and is not lost yet. I've also built something nice. 
+Now I've got a nice, tidy document that has it all, and is not lost yet. I've also built something nice. 
