@@ -13,6 +13,9 @@ The prototype gives a user the ability to register with an id and password, and 
 ### Stack
 There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platform-rails), with stateless authorization for scalability and portability of front end (adding mobile apps is the obvious next step). Geospacial queries rely on Redis store, which is asynchronously updated by the API with a snapshot of its current state. That allows to separate concerns and get both data stores to do what they are good at. Redis also keeps track of counters, and issues changes notifications to its data, that both API and front end can subscribe to. The front end is an [isomorphic app (Node, React, Redux)](https://github.com/niennte/aid-platform) listening to change notifications, tracking members online, rendering locations on a map, and enabling instant messaging between members via WebSocket (Socket.io). 
 
+![alt-text-1](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png "title-1") ![alt-text-2](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png "title-2")
+
+
 <img src="https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png" data-canonical-src="https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png" width="200" height="400" /> 
 
 <img src="https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png" data-canonical-src="https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png" width="200" height="400" /> 
