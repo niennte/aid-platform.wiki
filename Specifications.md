@@ -39,11 +39,11 @@ Once signed in, all users see a map (via the Google Maps API with the map geoloc
 
 The markers should be colored differently for two different kinds of needs: one-time tasks (i.e., to help carry a piece of heavy furniture) or for a material need (i.e., a homeless woman on your street who needs a blanket for winter).
 
-- _How would the homeless woman get online? In Toronto where this project caught me, a homeless woman needing a blanket for winter could get one free at a community center, or buy an industrially cleaned one for a buck or two in the nearest charity store, while a data plan on a smartphone would require a satisfying a credit check, verifying home address with utility bills, and committing to a two-year plan not priced for some one who would be interested in getting a blanket from a stranger. That's unless she has cable internet in her location (same procedure). To get free WiFi she would have to make purchase, somewhere (eg, in a cafe)._
+- _How would the homeless woman get online? In Toronto where this project caught me, a homeless woman needing a blanket for winter could get one free at a community center, or buy (an industrially cleaned) one for a buck or two in the nearest charity store, while a data plan on a smartphone would require satisfying a credit check, verifying home address with a utility bill, and committing to a two-year plan not priced for people who would be interested in getting a blanket from a stranger. That's unless she has cable internet in her location (same procedure). To get free WiFi she would have to make a purchase somewhere (eg, in a cafe)._
 
 The map should be movable and should refresh its results, geolocalized to the new location, if dragged to show a new area.
 
-- _What value does it offer to the user? Satisfy their curiosity as to what people might need in different areas? Sociological research? It is a technically expensive feature, it needs to have a purpose._
+- _What value does it offer to the user? Satisfy their curiosity as to what people might need in different areas? Conduct a sociological study? It is a technically expensive feature, it needs to have a purpose._
 
 - _It may make better sense to let the user define their radius of interest (proximity), or give them a list of what is being asked for, so they can assess whether or not they can help. Well, if they are indeed looking for a feasible act of kindness, that seems more helpful._
 
@@ -59,20 +59,20 @@ Upon clicking the button to fulfill the need, the volunteer is sent into a messa
 
 Once 5 separate users have clicked on the fulfillment button and sent messages to the requester, the need is no longer displayed on the site. This prevents people from putting up requests that last forever to which hundreds of people reply!
 
-- _ What's to prevent the request from being republished as a new one? And what's wrong with having 6 responses? _
+- _What's to prevent the request from being republished as a new one? And what's wrong with having 6 or 7 responses? What is the value is that, for the user?_ 
 
 What if 1 of the 5 users doesn't actually fulfill the help request, though? If, within 24 hours, the request still hasn't been marked as fulfilled, the requester can republish it. However, if either party marks the request as fulfilled (a status associated with the request that either the requester or volunteer can modify), it cannot be republished.
 
-- _ What happens if the request poster and volunteer disagree about the request being fulfilled? What is to prevent users from marking fulfilled requests they didn't fulfill? _
+- _What happens if the request poster and volunteer disagree about the request being fulfilled? What is to prevent volunteers from marking fulfilled requests they didn't fulfill?_
 
-Submitting a request
+### Submitting a request
 There should also be a button visible on the website allowing users to submit a request for help. You already saw the elements of a request above: there should be a brief description (300 characters max), a type of request (one-time tasks or material needs, as mentioned above), and a location (as a set of latitude and longitude coordinates). There is also a status of fulfilled or unfulfilled associated with the request, although by default, it is unfulfilled.
 
 Each request has multiple parties associated with it: it should have one requester and one-or-more responders.
 
 You can choose the exact terminology to use in your database tables and are not obligated to stick with "requester," for example.
 
-Counter
+### Counter
 There should be a counter for the number of unfulfilled help requests displayed on the homepage. This number should update every few seconds -- without reloading the page.
 
 Are you feeling like you're on specification overload? So many requirements! Get out your pen and paper, and just start drawing some wireframes.
@@ -81,7 +81,4 @@ You'll often work on projects where you have a sense of how things should work a
 
 You can also diagram in UML to map out your data structures if necessary.
 
-Technicalities
-You'll begin by creating a website the way you're used to doing so at this point: by using Ruby on Rails to get yourself up and running quickly with a robust codebase. Your project must also use React for the front-end. You must also write tests for your code.
-
-You must deploy your website live on the web. How you choose to do so is up to you.
+- _UML or wireframes cannot replace a viable model._
