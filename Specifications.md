@@ -10,7 +10,7 @@ There are so many opportunities to help people; why not build a platform to faci
 
 In this project, you'll build an aid platform in this project that connects people in need to willing volunteers in your (or any) community.
 
-- _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not all necessarily acting on kindness (Let's not darken our hearts with specific scenarios). At this day and age, an online application needs to have a way to protect the users from wrong-doing._
+- _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not all necessarily acting on kindness (let's not darken our hearts with specific scenarios). At this day and age, an online application needs to have a way to protect the users from wrong-doing._
 
 The project will give you an opportunity to work technically with roles and social connections, as well as with privacy requirements. 
 
@@ -20,22 +20,22 @@ You will also be sure that your website looks great on mobile devices and tablet
 
 The behavioral specifications for this project are hefty! Take your time to read through the requirements multiple times and to reflect longer on anything that doesn't make sense at first glance.
 
-- _With all respect, they don't make sense at the second glance either, or the third, no matter how many times you read them, and the longer you reflect, the less sense they make. Not unless the model is modified. Sorry if I sound unkind, but it is long what good intentions pave, unless they are substantiated practically. Here's some [examples I can think of](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
+- _With all respect, they don't make sense at the second glance either, or the third, no matter how many times you read them (and the longer you reflect, the less sense they make). Not unless the model is modified. Sorry if I sound unkind, but it has long been known what road good intentions pave, unless they have substance. Here's some [examples I can think of](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
 
 ### Functionality
 ###### Accounts
 A user must be able to sign up. They can create an account with their first name, last name, email address, and an upload button to submit a copy of a government-approved ID (approved formats: .jpg, .png, .pdf).
 
-- _Unfortunately, the fact that some one has an ID doesn't necessarily guarantee that they would do what they say. Most or all of wrong doing is done people who do have government-issued IDs. What prevents a lot of wrong doing is accountability (knowing who people are). I can see no way to implement this without modifying the suggested model. Again, here are [viable ways to do just that](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
+- _Unfortunately, the fact that some one has an ID doesn't guarantee that they would do what they say. Most if not all wrong-doing is perpetrated by people who do have government-issued IDs. What prevents a lot of wrong-doing is accountability (knowing who people are). It seems mathematically impossible to address that, without modifying the suggested model. Again, here are some [viable ways to do just that](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
 
 You do not need to worry about validating that an ID is government-issued or not. You only need to make sure that there is an upload functionality when creating an account and that it accepts the correct file formats.
 
-- _Even if the IDs ARE validated, it doesn't seem to solve anything._
+- _Even if the IDs ARE validated, it doesn't seem to solve anything, as pointed out above._
 
 ###### Volunteering to help
 Once signed in, all users see a map (via the Google Maps API with the map geolocalized reasonably to the user's current location) with markers on it indicating people in need of community help.
 
-- _That's the problem.  A single mom (or any single female I have ever met) wouldn't want to publicize her location along with the fact that she is single, to indefinite number of unknown people. In the suggested model, you can only identify accounts of people who respond, but you are still exposed to those who don't._
+- _That's the problem. No single mom (or single female) I have ever met would want to publicize her location along with the fact that she is single, to indefinite number of unknown people. In the suggested model, you can only identify accounts of people who respond, but you are still exposed to those who don't._
 
 The markers should be colored differently for two different kinds of needs: one-time tasks (i.e., to help carry a piece of heavy furniture) or for a material need (i.e., a homeless woman on your street who needs a blanket for winter).
 
@@ -51,8 +51,8 @@ The map should be movable and should refresh its results, geolocalized to the ne
 
 Think about how on Airbnb, Yelp, or Google Maps will show you different results if you move the search area around. If you need examples, feel free to visit these sites.
 
-- _The purpose of AirBnb is finding accommodation, or providing one (and even so, it does obfuscate the actual location). The purpose of Yelp is to advertise a business (public) location. What purpose is being fulfilled here?_
-- _Some needs may have NO location. For example, I've often helped people with things like getting a Skype app to work on their smartphone. This can be done on the phone -- or even better, on the chat._
+- _The purpose of AirBnb is finding accommodation, or providing one, therefore location is important (and even so, AirBnb does obfuscate the actual location). The purpose of Yelp is to advertise a business (public) location. What purpose is being fulfilled here?_
+- _Some needs may have NO location. For example, I many times helped people with things like getting a Skype app to work on their smartphone. This can be done on the phone -- or even better, on the chat. Do such need go without fulfillment?_
 
 Upon clicking a marker, information about the help request appears somewhere on the webpage (you choose where). For each help request, there should be a brief description (300 characters max), a type of request (one-time tasks or material needs, as mentioned above), a location (shown on the displayed map), and a status (fulfilled or unfulfilled, although only unfulfilled requests should be shown on the map). There should also be a button displayed somewhere on the webpage allowing users to volunteer to fulfill the selected need.
 
