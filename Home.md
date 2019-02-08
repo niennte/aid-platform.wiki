@@ -49,4 +49,6 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 
 I didn't.
 
-It came my way as an academic curriculum project, with specifications apparently designed ~~by some one who has never been to planet Earth~~ with no practical application in mind. As a self respecting developer, I've done my best to get it to make sense, besides showcasing buzzword technologies.
+It came my way as an academic curriculum project, with specifications apparently designed ~~by some one who has never been to planet Earth~~ with no practical application in mind. 
+
+The problem I was solving was that, based on my years of experience as a lady programmer, I came to the conclusion I needed a piece of paper with word "degree" on it, in English. I've got papers that are in English, and I've got papers that could be a degree in a better world. Now I've got one that has it all. I've also build something nice. 
