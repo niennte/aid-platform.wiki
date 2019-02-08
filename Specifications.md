@@ -12,9 +12,11 @@ In this project, you'll build an aid platform in this project that connects peop
 
 - _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not necessarily acting on kindness (Let's not darken our hearts with specific details). There has to be a way to protect the users._
 
-The project will give you an opportunity to work technically with roles and social connections, as well as with privacy requirements. You will also be sure that your website looks great on mobile devices and tablets.
+The project will give you an opportunity to work technically with roles and social connections, as well as with privacy requirements. 
 
-- _That's exactly point: privacy requirements are not being addressed._
+- _That's exactly point: privacy don't seem to be found anywhere._
+
+You will also be sure that your website looks great on mobile devices and tablets.
 
 The behavioral specifications for this project are hefty! Take your time to read through the requirements multiple times and to reflect longer on anything that doesn't make sense at first glance.
 
