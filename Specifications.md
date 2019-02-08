@@ -6,7 +6,7 @@ This can be at the global level, or it can be used to make a difference right ou
 
 There are so many opportunities to help people; why not build a platform to facilitate exchanged acts of kindness?
 
-- _ That's really sweet. _
+- _Cordially agreed._
 
 In this project, you'll build an aid platform in this project that connects people in need to willing volunteers in your (or any) community.
 
