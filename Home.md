@@ -12,16 +12,17 @@ A prototype of a one-to-many match making platform, based on geolocation and off
 
 The prototype gives a user the ability to register with an id and password, and then publish a "request", or respond to one published by another member. Published "requests" are geolocated as part of request creation, and are displayed on a map. Published request has a way to invite the poster to an IM session, if (s)he is online, drop a private message, officially "respond" to a request, i.e. commit to fulfill it, or view more details. The request can then be marked as "done", either by the poster or by the responder.
 
+### Screenshots
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2018-12-27+at+13.50.19.png)
 
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2018-12-27+at+14.01.41.png)
 
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2018-12-27+at+14.02.37.png)
-- - -
-Concept             |  Implementation 
-:-------------------------:|:-------------------------:
-![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/screencapture-infinite-sierra-74007-herokuapp-request-27-2018-12-27-14_07_12.png)  |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png)
 
+
+:-------------------------:|:-------------------------:
+![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/screencapture-infinite-sierra-74007-herokuapp-request-27-2018-12-27-14_07_12.png)  |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/screencapture-infinite-sierra-74007-herokuapp-response-46-2018-12-27-13_52_40.png)
+:-------------------------:|:-------------------------:
 
 
 ### Stack and architecture
