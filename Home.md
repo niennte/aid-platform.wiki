@@ -11,7 +11,7 @@ A prototype of a one-to-many match making platform, offering to members an abili
 The prototype gives a user the ability to register with an id and password, and then publish a "request", or respond to one published by another member. Published "requests" are geolocated as part of request creation, and are displayed on a map. Published request has a way to IM the poster if they are online, drop a private message, officially "respond" to a request, i.e. commit to fulfill it, and mark own request, or own response as "done". 
 
 ### Stack
-There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platform-rails), with stateless authorization for scalability and portability of front end (adding mobile apps is the obvious next step). Geospacial queries rely on Redis store, which is asynchronously updated by the API with a snapshot of each state. Redis also keeps track of counters, and issues changes notifications to its data, that both API and front end can subscribe to. The front end is an [isomorphic app (Node, React, Redux)](https://github.com/niennte/aid-platform) listening to change notifications, tracking members online, rendering locations on a map, and enabling instant messaging between members via WebSocket (Socket.io).  
+There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platform-rails), with stateless authorization for scalability and portability of front end (adding mobile apps is the obvious next step). Geospacial queries rely on Redis store, which is asynchronously updated by the API with a snapshot of its current state. That allows to separate concerns and get both data stores to do what they are good at. Redis also keeps track of counters, and issues changes notifications to its data, that both API and front end can subscribe to. The front end is an [isomorphic app (Node, React, Redux)](https://github.com/niennte/aid-platform) listening to change notifications, tracking members online, rendering locations on a map, and enabling instant messaging between members via WebSocket (Socket.io).  
 
 ### Is it perfect?
 No.
@@ -22,7 +22,7 @@ Yes.
 ### What is it good for?
 
 ##### it is effective
-The app has effectively solves the problem of 
+The app effectively solves the problem of 
 - communication:
 has ability for the members to send messages with push updates, displays presence indicators, and enables IM for members who are online, 
 - responding to data change:
