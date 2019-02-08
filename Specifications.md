@@ -6,6 +6,8 @@ This can be at the global level, or it can be used to make a difference right ou
 
 There are so many opportunities to help people; why not build a platform to facilitate exchanged acts of kindness?
 
+- _ That's really sweet. _
+
 In this project, you'll build an aid platform in this project that connects people in need to willing volunteers in your (or any) community.
 
 - _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not necessarily acting on kindness (Let's not darken our hearts with specific details). There has to be a way to protect the users. Here's what I think are [viable ways to do just that](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
