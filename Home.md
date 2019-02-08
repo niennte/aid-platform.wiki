@@ -17,6 +17,11 @@ The prototype gives a user the ability to register with an id and password, and 
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2018-12-27+at+14.01.41.png)
 
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2018-12-27+at+14.02.37.png)
+- - -
+![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/screencapture-infinite-sierra-74007-herokuapp-request-27-2018-12-27-14_07_12.png)
+
+![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/screencapture-infinite-sierra-74007-herokuapp-listings-4-2018-12-27-13_51_01.png)
+
 
 ### Stack and architecture
 The app is centered around the purpose of fulfilling a task, providing an object or doing something to the benefit of the request author, where a location is an important/decisive factor. That means that communication between members and geolocation functionalities are central to the design.
