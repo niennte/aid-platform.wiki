@@ -4,6 +4,8 @@
 
 A prototype of a one-to-many match making platform, offering to members an ability to either publish a "request" or respond / volunteer for a "request" published by another member. The app is centered around the purpose of fulfilling a task, or doing something together to the benefit of the request author, where a location is an important/decisive factor. That means that communication between members and geolocation functionalities are central to the design.
 
+![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2019-02-08+at+12.10.53.png)
+
 [Live demo](https://infinite-sierra-74007.herokuapp.com/)
 
 ### What does it do? 
