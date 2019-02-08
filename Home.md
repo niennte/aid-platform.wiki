@@ -15,7 +15,7 @@ There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platfor
 
 Concept             |  Implementation |  Data flow | Notifications
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
-![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-1.png)  |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png) |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-3.png) |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-3.png)
+![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-1.png)  |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png) |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-3.png) |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-4.png)
 
 
 
