@@ -18,16 +18,30 @@ Functionality
 Accounts
 A user must be able to sign up. They can create an account with their first name, last name, email address, and an upload button to submit a copy of a government-approved ID (approved formats: .jpg, .png, .pdf).
 
+- _Unfortunately, the fact that some one has an ID doesn't necessarily guarantee that they would do what they say. Most or all of wrong doing is done people who do have government-issued IDs. What prevents a lot of wrong doing is accountability (knowing who people are). I can see no way to implement this without modifying the suggested model. Again, here are [viable ways to do just that](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
+
 You do not need to worry about validating that an ID is government-issued or not. You only need to make sure that there is an upload functionality when creating an account and that it accepts the correct file formats.
+
+- _ Even if the IDs ARE validated, it doesn't seem to solve anything. _
 
 Volunteering to help
 Once signed in, all users see a map (via the Google Maps API with the map geolocalized reasonably to the user's current location) with markers on it indicating people in need of community help.
 
+- _ That's the problem.  A single mom (or any single female I have ever met) wouldn't want to publicize her location along with the fact that she is single, to indefinite number of unknown people. In the suggested model, you can only identify accounts of people who respond, but you are still exposed to those who don't. _
+
 The markers should be colored differently for two different kinds of needs: one-time tasks (i.e., to help carry a piece of heavy furniture) or for a material need (i.e., a homeless woman on your street who needs a blanket for winter).
+
+- _ In Toronto, a homeless woman needing a blanket for winter could get one for a buck or two in the nearest charity store, while a data plan on a smartphone would require a satisfying a credit check, verifying home address with utility bills, and committing to a two-year plan not priced for some one who would be interested in getting a blanket from a stranger.  _
 
 The map should be movable and should refresh its results, geolocalized to the new location, if dragged to show a new area.
 
+- _ What value does it offer to the user? Satisfy their curiosity as to what people might need in different locations? Sociological research? It is a technically expensive feature, it needs to have a purpose. _
+
+- _ It may make better sense to let the user define their radius of interest (proximity), or give them a list of what is being asked for, so they can assess whether or not they can help. Well, if they are indeed looking for a feasible act of kindness, that seems more helpful. _
+
 Think about how on Airbnb, Yelp, or Google Maps will show you different results if you move the search area around. If you need examples, feel free to visit these sites.
+
+- _ the purpose of AirBnb is finding accommodation, or providing one (and even that hides actual location). The purpose of Yelp is to advertise a business (public) location. What purpose is being fulfilled here? _
 
 Upon clicking a marker, information about the help request appears somewhere on the webpage (you choose where). For each help request, there should be a brief description (300 characters max), a type of request (one-time tasks or material needs, as mentioned above), a location (shown on the displayed map), and a status (fulfilled or unfulfilled, although only unfulfilled requests should be shown on the map). There should also be a button displayed somewhere on the webpage allowing users to volunteer to fulfill the selected need.
 
@@ -35,7 +49,11 @@ Upon clicking the button to fulfill the need, the volunteer is sent into a messa
 
 Once 5 separate users have clicked on the fulfillment button and sent messages to the requester, the need is no longer displayed on the site. This prevents people from putting up requests that last forever to which hundreds of people reply!
 
+- _ What's to prevent the request from being republished as a new one? And what's wrong with having 6 responses? _
+
 What if 1 of the 5 users doesn't actually fulfill the help request, though? If, within 24 hours, the request still hasn't been marked as fulfilled, the requester can republish it. However, if either party marks the request as fulfilled (a status associated with the request that either the requester or volunteer can modify), it cannot be republished.
+
+- _ What happens if the request poster and volunteer disagree about the request being fulfilled? What is to prevent users from marking fulfilled requests they didn't fulfill? _
 
 Submitting a request
 There should also be a button visible on the website allowing users to submit a request for help. You already saw the elements of a request above: there should be a brief description (300 characters max), a type of request (one-time tasks or material needs, as mentioned above), and a location (as a set of latitude and longitude coordinates). There is also a status of fulfilled or unfulfilled associated with the request, although by default, it is unfulfilled.
