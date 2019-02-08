@@ -39,7 +39,7 @@ Once signed in, all users see a map (via the Google Maps API with the map geoloc
 
 The markers should be colored differently for two different kinds of needs: one-time tasks (i.e., to help carry a piece of heavy furniture) or for a material need (i.e., a homeless woman on your street who needs a blanket for winter).
 
-- _How would the homeless woman get online? In Toronto where this project caught me, a homeless woman needing a blanket for winter could get one free at a community center, or buy (an industrially cleaned) one for a buck or two in the nearest charity store, while a data plan on a smartphone would require satisfying a credit check, verifying home address with a utility bill, and committing to a two-year plan not priced for people who would be interested in getting a blanket from a stranger. That's unless she has cable internet in her location (same procedure). To get free WiFi she would have to make a purchase somewhere (eg, in a cafe)._
+- _How would the homeless woman get online, and why would she want to? In Toronto where this project caught me, a homeless woman needing a blanket for winter could get one free at a community help center, or buy (an industrially cleaned) one for a buck or two in the nearest charity store, while a data plan on a smartphone would require satisfying a credit check, verifying home address with a utility bill, and committing to a two-year plan not priced for people who would be interested in getting a blanket from a stranger. That's unless she has cable internet in her location (same procedure). To get free WiFi she would have to make a purchase somewhere (eg, in a cafe)._
 
 The map should be movable and should refresh its results, geolocalized to the new location, if dragged to show a new area.
 
