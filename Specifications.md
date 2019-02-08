@@ -14,7 +14,7 @@ In this project, you'll build an aid platform in this project that connects peop
 
 The project will give you an opportunity to work technically with roles and social connections, as well as with privacy requirements. 
 
-- _That's exactly the point: privacy requirements seem nowhere to be found._
+- _That's exactly the point: privacy requirements seem nowhere to be found, and there is no way to add them._
 
 You will also be sure that your website looks great on mobile devices and tablets.
 
