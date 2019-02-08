@@ -60,11 +60,11 @@ Upon clicking the button to fulfill the need, the volunteer is sent into a messa
 
 Once 5 separate users have clicked on the fulfillment button and sent messages to the requester, the need is no longer displayed on the site. This prevents people from putting up requests that last forever to which hundreds of people reply!
 
-- _What's to prevent the request from being republished as a new one? And what's wrong with having 6 or 7 responses? What is the value is that, for the user?_ 
+- _What's to prevent the request from being republished as a new one? And what's wrong with having 6 or 7 responses? What is the value is that, for the users? It may be more practical to define "response" as a commitment to deliver within the next 24 hours, and automatically expire all responses after 24 hours unless they are fulfilled._ 
 
 What if 1 of the 5 users doesn't actually fulfill the help request, though? If, within 24 hours, the request still hasn't been marked as fulfilled, the requester can republish it. However, if either party marks the request as fulfilled (a status associated with the request that either the requester or volunteer can modify), it cannot be republished.
 
-- _What happens if the request poster and volunteer disagree about the request being fulfilled? What is to prevent volunteers from marking fulfilled requests they didn't fulfill?_
+- _What happens if the request poster and volunteer disagree about the request being fulfilled? What is to prevent volunteers from marking fulfilled requests they didn't fulfill? Why not require them to BOTH mark it?_
 
 ### Submitting a request
 There should also be a button visible on the website allowing users to submit a request for help. You already saw the elements of a request above: there should be a brief description (300 characters max), a type of request (one-time tasks or material needs, as mentioned above), and a location (as a set of latitude and longitude coordinates). There is also a status of fulfilled or unfulfilled associated with the request, although by default, it is unfulfilled.
