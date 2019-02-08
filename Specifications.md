@@ -30,12 +30,12 @@ A user must be able to sign up. They can create an account with their first name
 
 You do not need to worry about validating that an ID is government-issued or not. You only need to make sure that there is an upload functionality when creating an account and that it accepts the correct file formats.
 
-- _ Even if the IDs ARE validated, it doesn't seem to solve anything. _
+- _Even if the IDs ARE validated, it doesn't seem to solve anything._
 
 ###### Volunteering to help
 Once signed in, all users see a map (via the Google Maps API with the map geolocalized reasonably to the user's current location) with markers on it indicating people in need of community help.
 
-- _ That's the problem.  A single mom (or any single female I have ever met) wouldn't want to publicize her location along with the fact that she is single, to indefinite number of unknown people. In the suggested model, you can only identify accounts of people who respond, but you are still exposed to those who don't. _
+- _That's the problem.  A single mom (or any single female I have ever met) wouldn't want to publicize her location along with the fact that she is single, to indefinite number of unknown people. In the suggested model, you can only identify accounts of people who respond, but you are still exposed to those who don't._
 
 The markers should be colored differently for two different kinds of needs: one-time tasks (i.e., to help carry a piece of heavy furniture) or for a material need (i.e., a homeless woman on your street who needs a blanket for winter).
 
