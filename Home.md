@@ -8,10 +8,13 @@ The prototype gives a user the ability to register with an id and password, and 
 
 
 ### Stack
-There is a REST API (Rails and Postgre), with stateless authorization for scalability and portability of front end (adding mobile apps is the obvious next step). Geospacial queries rely on Redis store, which is asynchronously updated by the API with a snapshot of each state. Redis also keeps track of counters, and issues changes notifications to its data, that both API and front end can subscribe to. The front end is an isomorphic app (Node, React, Redux) listening to change notifications, tracking members online, rendering locations on a map, and enabling instant messaging between members via WebSocket (Socket.io).  
+There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platform-rails), with stateless authorization for scalability and portability of front end (adding mobile apps is the obvious next step). Geospacial queries rely on Redis store, which is asynchronously updated by the API with a snapshot of each state. Redis also keeps track of counters, and issues changes notifications to its data, that both API and front end can subscribe to. The front end is an [isomorphic app (Node, React, Redux)](https://github.com/niennte/aid-platform) listening to change notifications, tracking members online, rendering locations on a map, and enabling instant messaging between members via WebSocket (Socket.io).  
+
+### Is it perfect?
+No.
 
 ### Is it any good?
-Yes.
+Yes. Definitely.
 
 ### What is it good for?
 
@@ -33,6 +36,6 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 2) a portal to fulfill city / community needs that the city service is behind with (plant a tree, weed a public garden, clean up a littered area, help clean snow on public walkways after a heavy snowfall, etc.). The person identifying the need can publish the location and a description, volunteers can respond and coordinate the meet up, or contribute individually. There should be reputation votes, as well as some appreciation "badges" for the volunteers completing a public good task. There could also be "friends" and "follow" functionalities, as well as capacity to set geographical range of interest, for the projects. Also, a nice touch would be setting "availability", and notified of whatever is matching. Geolocating tasks (and adding a time based matching) would offer value beyond social media groups. 
 
 3) a number of niche projects:
-	 - "garden libraries" (community booths where you can add and take, could request for cetain book, or log the one you donated, along with a review - the garden library booths do have a location). Same as above: friends, groups, readers' clubs, follow functionality, chat and messaging (implemented), as well as geolocation offer value beyond face-book groups. 
-	 - matching organic farmers with people interested in certain types of organic foods, based on locations of farmer's markets. "Requests" are aggregated around a farmer's market locations based on proximity, and displayed to farmers in a weighted manner (eg, if I have a carrots for sale, I can see markers with number of likely number of carrot buyers in the proximity of each farmer's market I could chose to come to).  
+	 - "garden libraries" (community-maintained booths where you can contribute or borrow a book, could request for certain book, or log the one you donated, along with a review - the garden library booths do have a location). Same as above: "friends", groups, readers' clubs, follow functionality, chat and messaging (implemented), as well as geolocation would offer value beyond social media groups. 
+	 - matching organic farmers with people interested in certain types of organic foods, based on locations of farmer's markets. "Requests" are aggregated around a farmer's market locations based on proximity, and displayed to farmers in a weighted manner (e.g., if I am a farmer and have carrots for sale, I can see markers with number of likely number of carrot buyers in the proximity of each farmer's market so I could chose where to go).  
 	 - matching information seekers/learners with persons willing to organize and conduct a public workshop or event on a sought-after subject (technical knowledge, legal knowledge, photography, organizing independent travel, singing in a quire etc.) It is different from a meetup in that people would be able to express their interest in a subject, and get matched based on geographical proximity, with "volunteers" being generous persons with some valuable to share. The locations would be a public venue, matched programmatically to a number of persons with the same interest in the same area against a list of suitable public venues. The result would be displayed on a map, with the number of "requestors" in the area. 
