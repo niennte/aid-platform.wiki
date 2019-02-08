@@ -19,10 +19,9 @@ The prototype gives a user the ability to register with an id and password, and 
 
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2018-12-27+at+14.02.37.png)
 
-
+Request             |  Response
 :-------------------------:|:-------------------------:
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/screencapture-infinite-sierra-74007-herokuapp-request-27-2018-12-27-14_07_12.png)  |  ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/screencapture-infinite-sierra-74007-herokuapp-response-46-2018-12-27-13_52_40.png)
-:-------------------------:|:-------------------------:
 
 
 ### Stack and architecture
