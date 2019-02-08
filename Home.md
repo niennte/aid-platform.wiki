@@ -1,11 +1,12 @@
-## What is it?
+# [Aid Platform](https://infinite-sierra-74007.herokuapp.com/)
+
+### What is it?
 
 One-to-many match making platform, offering to members an ability to either publish a "request" or respond / volunteer for a request published by another member. The app is centered around the purpose of fulfilling a task, or doing something together to the benefit of the request author, where a location is an important/decisive factor. That means that communication between members and geolocation functionalities are central to the design.
 
 ### What does it do? 
 
 The prototype gives a user the ability to register with an id and password, and then publish a "request", or respond to one published by another member. Published "requests" are geolocated as part of request creation, and are displayed on a map. Published request has a way to IM the poster if they are online, drop a private message, officially "respond" to a request, i.e. commit to fulfill it, and mark own request, or own response as "done". 
-
 
 ### Stack
 There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platform-rails), with stateless authorization for scalability and portability of front end (adding mobile apps is the obvious next step). Geospacial queries rely on Redis store, which is asynchronously updated by the API with a snapshot of each state. Redis also keeps track of counters, and issues changes notifications to its data, that both API and front end can subscribe to. The front end is an [isomorphic app (Node, React, Redux)](https://github.com/niennte/aid-platform) listening to change notifications, tracking members online, rendering locations on a map, and enabling instant messaging between members via WebSocket (Socket.io).  
@@ -40,6 +41,8 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 	 - matching organic farmers with people interested in certain types of organic foods, based on locations of farmer's markets. "Requests" are aggregated around a farmer's market locations based on proximity, and displayed to farmers in a weighted manner (e.g., if I am a farmer and have carrots for sale, I can see markers with number of likely number of carrot buyers in the proximity of each farmer's market so I could chose where to go).  
 	 - matching information seekers/learners with persons willing to organize and conduct a public workshop or event on a sought-after subject (technical knowledge, legal knowledge, photography, organizing independent travel, singing in a quire etc.) It is different from a meetup in that people would be able to express their interest in a subject, and get matched based on geographical proximity, with "volunteers" being generous persons with some valuable to share. The locations would be a public venue, matched programmatically to a number of persons with the same interest in the same area against a list of suitable public venues. The result would be displayed on a map, with the number of "requestors" in the area. 
 
-### Why would I build anything as ~~crazy~~ abstract as that?
+### Why would I want to build anything as ~~crazy~~ abstract as that?
+
+I didn't.
 
 It came my way as an academic curriculum project, with specifications apparently designed with no practical use in mind. I've done my best to get it to make sense, besides showcasing buzzword technologies.
