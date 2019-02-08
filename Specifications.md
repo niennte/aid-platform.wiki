@@ -20,7 +20,7 @@ You will also be sure that your website looks great on mobile devices and tablet
 
 The behavioral specifications for this project are hefty! Take your time to read through the requirements multiple times and to reflect longer on anything that doesn't make sense at first glance.
 
-- _With all respect, they don't make sense at the second glance either, or the third, no matter how many times you read them. Not unless the model is modified. Here's some [examples I can think of](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
+- _With all respect, they don't make sense at the second glance either, or the third, no matter how many times you read them, and the longer you reflect, the less sense they make. Not unless the model is modified. Sorry if I sound unkind, but it is known where good intentions lead, without substance. Here's some [examples I can think of](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
 
 ### Functionality
 ###### Accounts
