@@ -39,13 +39,15 @@ Once signed in, all users see a map (via the Google Maps API with the map geoloc
 
 The markers should be colored differently for two different kinds of needs: one-time tasks (i.e., to help carry a piece of heavy furniture) or for a material need (i.e., a homeless woman on your street who needs a blanket for winter).
 
-- _In Toronto, a homeless woman needing a blanket for winter could get one for a buck or two in the nearest charity store, while a data plan on a smartphone would require a satisfying a credit check, verifying home address with utility bills, and committing to a two-year plan not priced for some one who would be interested in getting a blanket from a stranger. That's unless she has cable internet in her location (same procedure). To get free WiFi she would have to spend more that in a charity store, in a cafe._
+- _How would the homeless woman get online? In Toronto where this project caught me, a homeless woman needing a blanket for winter could get one free at a community center, or buy an industrially cleaned one for a buck or two in the nearest charity store, while a data plan on a smartphone would require a satisfying a credit check, verifying home address with utility bills, and committing to a two-year plan not priced for some one who would be interested in getting a blanket from a stranger. That's unless she has cable internet in her location (same procedure). To get free WiFi she would have to make purchase, somewhere (eg, in a cafe)._
 
 The map should be movable and should refresh its results, geolocalized to the new location, if dragged to show a new area.
 
 - _ What value does it offer to the user? Satisfy their curiosity as to what people might need in different areas? Sociological research? It is a technically expensive feature, it needs to have a purpose. _
 
-- _ It may make better sense to let the user define their radius of interest (proximity), or give them a list of what is being asked for, so they can assess whether or not they can help. Well, if they are indeed looking for a feasible act of kindness, that seems more helpful. _
+- _It may make better sense to let the user define their radius of interest (proximity), or give them a list of what is being asked for, so they can assess whether or not they can help. Well, if they are indeed looking for a feasible act of kindness, that seems more helpful._
+
+- _Same goes for markers colored by type of task. People acting on kindness usually don't decide on the type of kindness they want to act on._
 
 Think about how on Airbnb, Yelp, or Google Maps will show you different results if you move the search area around. If you need examples, feel free to visit these sites.
 
