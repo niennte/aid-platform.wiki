@@ -10,7 +10,7 @@ There are so many opportunities to help people; why not build a platform to faci
 
 In this project, you'll build an aid platform in this project that connects people in need to willing volunteers in your (or any) community.
 
-- _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not all necessarily acting on kindness (Let's not darken our hearts with specific scenarios). There has to be a way to protect the users from wrong-doing._
+- _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not all necessarily acting on kindness (Let's not darken our hearts with specific scenarios). At this day and age, an online application needs to have a way to protect the users from wrong-doing._
 
 The project will give you an opportunity to work technically with roles and social connections, as well as with privacy requirements. 
 
