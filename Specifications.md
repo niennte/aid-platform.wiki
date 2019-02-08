@@ -10,14 +10,18 @@ There are so many opportunities to help people; why not build a platform to faci
 
 In this project, you'll build an aid platform in this project that connects people in need to willing volunteers in your (or any) community.
 
-- _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not necessarily acting on kindness (Let's not darken our hearts with specific details). There has to be a way to protect the users. Here's what I think are [viable ways to do just that](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
+- _The main issue I can't help seeing in this project is that people seeking acts of kindness would seriously compromise their privacy by exposing their locations and personal situation to indefinite number of unknown people, not necessarily acting on kindness (Let's not darken our hearts with specific details). There has to be a way to protect the users. 
 
 The project will give you an opportunity to work technically with roles and social connections, as well as with privacy requirements. You will also be sure that your website looks great on mobile devices and tablets.
 
+- _That's exactly point: privacy requirements are not being addressed._
+
 The behavioral specifications for this project are hefty! Take your time to read through the requirements multiple times and to reflect longer on anything that doesn't make sense at first glance.
 
-Functionality
-Accounts
+- _With all respect, they don't make sense at the second glance either, or the third. Not unless the model is modified._
+
+### Functionality
+###### Accounts
 A user must be able to sign up. They can create an account with their first name, last name, email address, and an upload button to submit a copy of a government-approved ID (approved formats: .jpg, .png, .pdf).
 
 - _Unfortunately, the fact that some one has an ID doesn't necessarily guarantee that they would do what they say. Most or all of wrong doing is done people who do have government-issued IDs. What prevents a lot of wrong doing is accountability (knowing who people are). I can see no way to implement this without modifying the suggested model. Again, here are [viable ways to do just that](https://github.com/niennte/aid-platform/wiki#it-is-useful)_
@@ -26,18 +30,18 @@ You do not need to worry about validating that an ID is government-issued or not
 
 - _ Even if the IDs ARE validated, it doesn't seem to solve anything. _
 
-Volunteering to help
+###### Volunteering to help
 Once signed in, all users see a map (via the Google Maps API with the map geolocalized reasonably to the user's current location) with markers on it indicating people in need of community help.
 
 - _ That's the problem.  A single mom (or any single female I have ever met) wouldn't want to publicize her location along with the fact that she is single, to indefinite number of unknown people. In the suggested model, you can only identify accounts of people who respond, but you are still exposed to those who don't. _
 
 The markers should be colored differently for two different kinds of needs: one-time tasks (i.e., to help carry a piece of heavy furniture) or for a material need (i.e., a homeless woman on your street who needs a blanket for winter).
 
-- _ In Toronto, a homeless woman needing a blanket for winter could get one for a buck or two in the nearest charity store, while a data plan on a smartphone would require a satisfying a credit check, verifying home address with utility bills, and committing to a two-year plan not priced for some one who would be interested in getting a blanket from a stranger.  _
+- _In Toronto, a homeless woman needing a blanket for winter could get one for a buck or two in the nearest charity store, while a data plan on a smartphone would require a satisfying a credit check, verifying home address with utility bills, and committing to a two-year plan not priced for some one who would be interested in getting a blanket from a stranger. That's unless she has cable internet in her location (same procedure). To get free WiFi she would have to spend more that in a charity store, in a cafe._
 
 The map should be movable and should refresh its results, geolocalized to the new location, if dragged to show a new area.
 
-- _ What value does it offer to the user? Satisfy their curiosity as to what people might need in different locations? Sociological research? It is a technically expensive feature, it needs to have a purpose. _
+- _ What value does it offer to the user? Satisfy their curiosity as to what people might need in different areas? Sociological research? It is a technically expensive feature, it needs to have a purpose. _
 
 - _ It may make better sense to let the user define their radius of interest (proximity), or give them a list of what is being asked for, so they can assess whether or not they can help. Well, if they are indeed looking for a feasible act of kindness, that seems more helpful. _
 
