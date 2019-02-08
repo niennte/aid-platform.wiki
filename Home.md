@@ -47,4 +47,4 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 
 I didn't.
 
-It came my way as an academic curriculum project, with specifications apparently designed with no practical use in mind. I've done my best to get it to make sense, besides showcasing buzzword technologies.
+It came my way as an academic curriculum project, with specifications apparently designed ~~by some one who has never been to planet Earth~~ with no practical application in mind. As a self respecting developer, I've done my best to get it to make sense, besides showcasing buzzword technologies.
