@@ -52,6 +52,7 @@ The map should be movable and should refresh its results, geolocalized to the ne
 Think about how on Airbnb, Yelp, or Google Maps will show you different results if you move the search area around. If you need examples, feel free to visit these sites.
 
 - _The purpose of AirBnb is finding accommodation, or providing one (and even so, it does obfuscate the actual location). The purpose of Yelp is to advertise a business (public) location. What purpose is being fulfilled here?_
+- _Some needs may have NO location. For example, I've often helped people with things like getting a Skype app to work on their smartphone. This can be done on the phone -- or even better, on the chat._
 
 Upon clicking a marker, information about the help request appears somewhere on the webpage (you choose where). For each help request, there should be a brief description (300 characters max), a type of request (one-time tasks or material needs, as mentioned above), a location (shown on the displayed map), and a status (fulfilled or unfulfilled, although only unfulfilled requests should be shown on the map). There should also be a button displayed somewhere on the webpage allowing users to volunteer to fulfill the selected need.
 
