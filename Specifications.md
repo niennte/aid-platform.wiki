@@ -43,15 +43,15 @@ The markers should be colored differently for two different kinds of needs: one-
 
 The map should be movable and should refresh its results, geolocalized to the new location, if dragged to show a new area.
 
-- _ What value does it offer to the user? Satisfy their curiosity as to what people might need in different areas? Sociological research? It is a technically expensive feature, it needs to have a purpose. _
+- _What value does it offer to the user? Satisfy their curiosity as to what people might need in different areas? Sociological research? It is a technically expensive feature, it needs to have a purpose._
 
 - _It may make better sense to let the user define their radius of interest (proximity), or give them a list of what is being asked for, so they can assess whether or not they can help. Well, if they are indeed looking for a feasible act of kindness, that seems more helpful._
 
-- _Same goes for markers colored by type of task. People acting on kindness usually don't decide on the type of kindness they want to act on._
+- _Same goes for markers colored by type of task. People acting on kindness usually don't decide beforehand on the type of kindness they are interested in manifesting._
 
 Think about how on Airbnb, Yelp, or Google Maps will show you different results if you move the search area around. If you need examples, feel free to visit these sites.
 
-- _ the purpose of AirBnb is finding accommodation, or providing one (and even that hides actual location). The purpose of Yelp is to advertise a business (public) location. What purpose is being fulfilled here? _
+- _The purpose of AirBnb is finding accommodation, or providing one (and even so, it does obfuscate the actual location). The purpose of Yelp is to advertise a business (public) location. What purpose is being fulfilled here?_
 
 Upon clicking a marker, information about the help request appears somewhere on the webpage (you choose where). For each help request, there should be a brief description (300 characters max), a type of request (one-time tasks or material needs, as mentioned above), a location (shown on the displayed map), and a status (fulfilled or unfulfilled, although only unfulfilled requests should be shown on the map). There should also be a button displayed somewhere on the webpage allowing users to volunteer to fulfill the selected need.
 
