@@ -18,7 +18,7 @@ Yes. Definitely.
 
 ### What is it good for?
 
-##### effective
+##### it is effective
 The app has effectively solves the problem of 
 - communication:
 has ability for the members to send messages with push updates, displays presence indicators, and enables IM for members who are online, 
@@ -27,7 +27,7 @@ handles real time data changes (it relies on push notifications to trigger reque
 - geospacial queries:
 Fast and scalable geospacial capabilities (distance calculation, location based queries).
 
-##### useful
+##### it is useful
 
 Here's what I see as possible value-offering scenarios for this prototype, with only minor modifications / enhancements:
 
@@ -39,3 +39,7 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 	 - "garden libraries" (community-maintained booths where you can contribute or borrow a book, could request for certain book, or log the one you donated, along with a review - the garden library booths do have a location). Same as above: "friends", groups, readers' clubs, follow functionality, chat and messaging (implemented), as well as geolocation would offer value beyond social media groups. 
 	 - matching organic farmers with people interested in certain types of organic foods, based on locations of farmer's markets. "Requests" are aggregated around a farmer's market locations based on proximity, and displayed to farmers in a weighted manner (e.g., if I am a farmer and have carrots for sale, I can see markers with number of likely number of carrot buyers in the proximity of each farmer's market so I could chose where to go).  
 	 - matching information seekers/learners with persons willing to organize and conduct a public workshop or event on a sought-after subject (technical knowledge, legal knowledge, photography, organizing independent travel, singing in a quire etc.) It is different from a meetup in that people would be able to express their interest in a subject, and get matched based on geographical proximity, with "volunteers" being generous persons with some valuable to share. The locations would be a public venue, matched programmatically to a number of persons with the same interest in the same area against a list of suitable public venues. The result would be displayed on a map, with the number of "requestors" in the area. 
+
+### Why would I build anything as ~~crazy~~ abstract as that?
+
+It came my way as an academic curriculum project, with specifications apparently designed with no practical use in mind. I've done my best to get it to make sense, besides showcasing buzzword technologies.
