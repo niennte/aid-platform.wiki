@@ -18,7 +18,7 @@ The prototype gives a user the ability to register with an id and password, and 
 
 ![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/aid-platform/Screen+Shot+2018-12-27+at+14.02.37.png)
 
-### Stack
+### Stack and architecture
 The app is centered around the purpose of fulfilling a task, providing an object or doing something to the benefit of the request author, where a location is an important/decisive factor. That means that communication between members and geolocation functionalities are central to the design.
 
 There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platform-rails), with stateless authorization for scalability and portability of front end (adding mobile apps is the obvious next step). Geospacial queries rely on Redis store, which is asynchronously updated by the API with a snapshot of its current state. That allows to separate concerns and get both data stores to do what they are good at. Redis also keeps track of counters, and issues changes notifications to its data, that both API and front end can subscribe to. The front end is an [isomorphic app (Node, React, Redux)](https://github.com/niennte/aid-platform) listening to change notifications, tracking members online, rendering locations on a map, and enabling instant messaging between members via WebSocket (Socket.io). 
