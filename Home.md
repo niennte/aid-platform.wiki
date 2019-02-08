@@ -71,4 +71,4 @@ My underlying motivation was that, based on my years of experience as a lady pro
 
 Now I've got a nice, tidy document that has it all, and is not lost yet. I've also built something nice. 
 
-This said, I'd definitely try some or all of the models listed above - and I'd love for any one else to do that, if they have the time and take the trouble (feel free to use). After all, technology is at its best when used to help people.
+This said, I'd definitely try some or all of the models [listed above](https://github.com/niennte/aid-platform/wiki#it-is-useful) - and I'd love for any one else to do that, if they have the time and take the trouble (feel free to use any part, just be nice if possible). After all, technology is at its best when used to help people.
