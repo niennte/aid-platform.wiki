@@ -81,5 +81,3 @@ Are you feeling like you're on specification overload? So many requirements! Get
 You'll often work on projects where you have a sense of how things should work and what you want. It's harder to see how it all pieces together though. Basic wireframing is an invaluable skill for developers, even if you have designers helping you out on a project. 
 
 You can also diagram in UML to map out your data structures if necessary.
-
-- _UML or wireframes cannot replace a viable model._
