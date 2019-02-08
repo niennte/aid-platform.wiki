@@ -17,7 +17,7 @@ There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platfor
 No.
 
 ### Is it any good?
-Yes. Definitely.
+Yes. 
 
 ### What is it good for?
 
