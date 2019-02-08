@@ -15,9 +15,9 @@ There is a [REST API (Rails and Postgre)](https://github.com/niennte/aid-platfor
 
 Solarized dark             |  Solarized Ocean |  Solarized Ocean
 :-------------------------:|:-------------------------:|:-------------------------:
-![test1](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png)  | 
-![test2](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png) |
-![test3](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png)
+(![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png))[https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png]  | 
+![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png) |
+![](https://s3.amazonaws.com/quod.erat.demonstrandum/portfolio/img/overview-2.png)
 
 ### Is it perfect?
 No.
