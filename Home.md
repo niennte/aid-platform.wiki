@@ -69,12 +69,12 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 
 ### Why would I want to build ~~anything as crazy as that~~ an abstract prototype?
 
-I didn't.
+In a nutshell, I didn't, really. But it ended up being pretty cool, in my opinion.
 
-It came into my life as an academic curriculum project, with [specifications](https://github.com/niennte/aid-platform/wiki/Specifications) apparently designed by some very nice person ~~who has never been to planet Earth yet...~~ eh, who was being nice in an abstract way. The main technical model was that 'technology can be used in many ways, but it's best used to help people.'
+It came into my life as an academic curriculum project, with specifications apparently designed by some very nice person ~~who has never been to planet Earth yet...~~ eh, who was being nice in an abstract way. The main technical model was that 'technology can be used in many ways, but it's best used to help people.'
 
 My underlying motivation was that, based on my years of experience as a lady programmer, I came to the conclusion I needed a piece of paper with words "degree in development" on it, in English. I've got a lot of documents, some of them in English, others not in English but one would think reasonably amount to a degree in development, and still more documents in a variety of languages that got lost and cannot be restored short of dedicating the rest of my life to the mission. 
 
 Now I've got a nice, tidy document that has it all, and is not lost yet. I've also built something nice. 
 
-This said, I'd definitely try some or all of the models [listed above](https://github.com/niennte/aid-platform/wiki#it-is-useful) - and I'd love for any one else to do that, if they have the time and take the trouble (feel free to use any part, just be nice if possible). After all, technology is at its best when used to help people.
+This said, I'd definitely try some or all of the models [listed above](https://github.com/niennte/aid-platform/wiki#it-is-useful) - and I'd love for any one else to do that, if they have the time and take the trouble (feel free to use any part, just be nice if possible). After all, it is true that technology is at its best when used to help people.
