@@ -69,7 +69,7 @@ Here's what I see as possible value-offering scenarios for this prototype, with 
 
 ### Why would I want to build ~~anything as crazy as that~~ an abstract prototype?
 
-In a nutshell, I didn't, really. But it ended up being pretty cool, in my opinion.
+In a nutshell, I didn't, really. But it ended up being pretty cool, in my humble opinion.
 
 It came into my life as an academic curriculum project, with specifications apparently designed by some very nice person ~~who has never been to planet Earth...~~ eh, who was being nice in an abstract way. The main technical concept was that 'technology can be used in many ways, but it's best used to help people' - which is great as far as it goes.
 
